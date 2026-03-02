@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> mi oruro </title>
+<style>
+body{
+    margin:0;
+    background-color:darkred;
+    text-align:center;
+}
+
+/* ENCABEZADO */
+.encabezado{
+    background-color:red;
+    padding:40px;
+    position:relative;
+    color:white;
+    font-family:Georgia;
+}
+.escudo-izq {
+     position: absolute;
+     top: 10px;
+     left: 10px;
+     width: 120px;
+ }
+.escudo-der {
+     position: absolute;
+     top:10px;
+     right: 10px;
+     width: 120px;
+}
+/* BOTONES VISUALES */
+.menu{
+    background-color:black;
+    padding:15px;
+}
+.menu a{
+      text-decoration:none;
+}
+.boton{
+    display:inline-block;
+    background-color:red;
+    color:white;
+    padding:10px 25px;
+    margin:10px;
+    border-radius:8px;
+    font-weight:bold;
+    font-family:Georgia;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background-color:gold;
+    color:black;
+}
+.seccion{
+    padding:60px;
+    color:white;
+}
+ .historia-texto{
+     background-color:white;
+     color:black;
+     padding:20x;
+     border-radius:10px;
+     text-align:justify;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="encabezado">
+       <img src="escudoOr1.jpg" class="escudo-izq">
+       <img src="escudBol1.jpg" class="escudo-der">
+<h1>ORURO</h1>
+</div>
+
+<!-- MENÚ SOLO VISUAL -->
+<div class="menu">
+    <a href="#inicio"><div class="boton">INICIO</div></a>
+    <a href="#historia"><div class="boton">HISTORIA</div></a>
+    <a href="#historia"><div class="boton">IMAGENES</div></a>
+    <div class="boton">MAPA</div>
+    <div class="boton">CONTÁCTANOS</div>
+</div>
+
+<!-- SECCIÓN INICIO -->
+<div id="inicio" class="seccion">
+    <h2>Inicio</h2>
+    <p>El poder de tus brazos Oruro</p>
+    <img src="oruro.jpg" width="800">
+</div>
+
+<!-- SECCIÓN HISTORIA -->
+<div id="historia" class="seccion">
+    <h2>Historia</h2>
+    <p class="historia-texto"style="font-size:20px;">La ciudad de Oruro Oruro fue fundada el 1 de noviembre de 1606 por el oidor de la Real Audiencia de Charcas, Manuel de Castro y Padilla. Es una ciudad y municipio de Bolivia, capital y ciudad más poblada del departamento de Oruro y de la provincia de Cercado. El municipio tiene una población de 264 683 habitantes (según el último censo boliviano de 2012), convirtiéndose de esa manera en la quinta ciudad más poblada de Bolivia. El Instituto Nacional de Estadística (INE) estima que la población de Oruro llegó al año 2020 a los 302 643 habitantes, aproximadamente.[6]​[7]​ Oruro se encuentra ubicada a una altitud de 3735 siendo también considerada entre las ciudades más altas del mundo.</p>
+</div>
+<!-- SECCIÓN IMAGENES -->
+<div id="imagenes" class="seccion">
+    <h2>video de oruro</h2>
+    
+    <video widht="800" controls>
+    <source src="oruro123.mp4"type="video/mp4">
+    tu navegador no soporta el video.
+   </video>
+
+</div>
+
+</body>
+</html>
